@@ -1,14 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> First web dev </title>
+    <title>First Web Dev</title>
+    <style>
+        :root {
+            --color-coffee: #60241E;
+            --color-yellow: #FFB22C;
+            --color-mairng: #561C24;
+            --color-beige: #A9907E;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: yellow;
+            background-color: var(--color-beige);
+        }
+
+        h2 {
+            font-family: Georgia;
+            color: maroon;
+        }
+
+        p {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: blue;
+        }
+
+        #para1,
+        #para4 {
+            color: black;
+        }
+
+        #para2,
+        .text-bold {
+            color: crimson;
+            font-weight: 600;
+        }
+
+        .italic {
+            font-style: italic;
+        }
+
+        .card {
+            border: 1px solid rebeccapurple;
+            border-radius: 4px;
+            width: 200px;
+            text-align: center;
+        }
+
+        .card-name,
+        .card-profession {
+            font-weight: bolder;
+            color: deeppink;
+        }
+
+        .card-actress .card-name {
+            color: lawngreen;
+        }
+    </style>
 </head>
+
 <body>
-    this is the second class
-<h1> Learning everything is so cool</h1>
-<h2> Second heading</h2>
-<h3> Third heading</h3>
+    <nav>
+        <a href="./about-me.html" title="About Me"></a>
+    </nav>
+
+    This is the second class.
+
+    <h1 style="color: maroon;">Learning everything is so cool</h1>
+
+    <h2 style="color: peru;">Second heading</h2>
+
+    <h3 style="color: orangered;">Third heading</h3>
+
+    <h4 style="color: chocolate;">Fourth heading</h4>
+
+    <h5>Fifth heading</h5>
+
+    <h6>Sixth heading</h6>
+
+    <br>
+
+    Unisha
+    <br>
+    Basnet
+
+    <br><br>
+
+    <a href="https://www.google.com/?client=safari">Google</a>
+
+    <a href="https://www.google.com/?client=safari" target="_blank">
+        Google
+    </a>
+
+    <br><br>
+
+    <img src="./images/pic.jpeg" alt="My First Born" height="100" width="100">
+
+    <img src="./images/pic1.jpeg" alt="Picture 1" height="100" width="100">
+
+    <img src="./images/pic2.jpeg" height="200" width="100" style="color: maroon;" alt="Yay">
+
+    <img src="./images/pic3.jpeg" height="200" width="100" style="object-fit: contain;" alt="Picture 3">
+
+    <p>
+        This is second web dev class
+        <br>
+        and we are trying to learn HTML and our professor is Sanjay sir.
+    </p>
+
+    <p id="para1">RAM</p>
+
+    <p id="para2" class="text-bold italic">HARI</p>
+
+    <p id="para3">SITA</p>
+
+    <p id="para4">KRISHNA</p>
+
+    <p id="para5">RAWAN</p>
+
+    <div class="card">
+        <div class="content">
+            <p>puppy</p>
+            <p>animal</p>
+        </div>
+    </div>
+
+    <div class="card card-actor">
+        <div class="content">
+        </div>
+    </div>
+    <br>
+    <div class="card card-actor">
+        <div class="content">
+            <p class="card-name"> Ranbir Kapoor</p>
+            <p class="card profession"> Actor</p>
+        </div>
+    </div>
+    <br>
+    <div class="card card-actress">
+        <div class="content">
+            <p class="card-name"> Alia Bhatt</p>
+            <p class="card profession"> Actress </p>
+        </div>
+    </div>
 </body>
+
 </html>

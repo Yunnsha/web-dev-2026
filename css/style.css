@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+:root {
+    --color-lightyellow: rgb(247, 247, 164) ;
+    --color-pink: #F8BED7;
+    --color-thanos: #4843a8;
+}
+
+body {
+    font-family: monospace;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(240, 50, 88);
+    font-size: medium;
+    text-decoration: underline ;
+}
+
+ol {
+    list-style-type: upper-latin;
+}
+
+ol li::first-letter {
+    text-transform: uppercase;
+    font-size: 1.5em;
+
+    font-weight: bold;
+    color: var(--color-thanos);
+}
+ul,ol {
+    padding-left: 28px;
+}
