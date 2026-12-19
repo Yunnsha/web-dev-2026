@@ -39,3 +39,6 @@ ol li::first-letter {
 ul,ol {
     padding-left: 28px;
 }
+svg{
+    fill: pink;
+}
